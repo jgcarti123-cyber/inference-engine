@@ -6,6 +6,7 @@ Short notes to reread, one file per concept. Written with Claude; the "In my wor
 2. [Softmax](02-softmax.md)
 3. [Attention](03-attention.md)
 4. [Matrix multiplication](04-matmul.md)
+5. [What attention is for: layers and steps](05-layers.md)
 
 ## Where these fit
 ```

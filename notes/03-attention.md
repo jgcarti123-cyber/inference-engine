@@ -36,6 +36,8 @@ mix V's   [6.69, 3.31]           share × V, added what "sat" learns
 - √d stops long vectors from giving huge scores, where one token takes almost everything.
 - All tokens can run in parallel: none waits for another's new vector.
 
+**What it's actually for:** see [layers and steps](05-layers.md).
+
 ## Not covered yet
 In real models the mix is added to the token's old vector, and a token may only look at
 itself and earlier tokens.
