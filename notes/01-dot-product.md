@@ -54,5 +54,23 @@ Most of the arithmetic in an LLM is this.
 2. `[896]`, and 802,816 multiplications
 </details>
 
+## What each piece does, and where it's used
+
+| Piece | What it does | Where in an LLM |
+|---|---|---|
+| Vector | Holds one thing as a list of numbers | Each token is one (896 long in Qwen2.5-0.5B) |
+| Dot product | One score: how much two vectors line up | Attention: how relevant one token is to another |
+| Matrix x vector | Many dot products; turns a vector into a new one | Making Q, K, V; the feed-forward layers; scoring every possible next token |
+| Reduction | Combines many numbers into one | Adding inside every dot product |
+
+**For inference speed:** matrix multiplication is where most of the compute goes, so it's
+what we'll write fast versions of in phases 3 (CPU) and 4 (GPU).
+
+## Read next
+- [3Blue1Brown: linear algebra](https://www.3blue1brown.com/topics/linear-algebra): start here, very visual
+- [Attention Is All You Need](https://arxiv.org/abs/1706.03762): section 3.2 shows dot products in attention
+- [Qwen2.5 Technical Report](https://arxiv.org/abs/2412.15115): the model family we'll run
+- [BLAS](https://www.netlib.org/blas/): the standard library interface for fast matrix maths (reference, later)
+
 ## In my words
 -

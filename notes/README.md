@@ -4,3 +4,14 @@ Short notes to reread, one file per concept. Written with Claude; the "In my wor
 
 1. [Dot product and matrix x vector](01-dot-product.md)
 2. [Softmax](02-softmax.md)
+
+## Where these fit
+```
+token vectors → matrix x vector → Q, K, V → Q · K → softmax → mix V → ... → softmax → next token
+                (lesson 1)                  (lesson 1) (lesson 2)          (lesson 2)
+```
+
+## Papers for later
+- [RoFormer (RoPE)](https://arxiv.org/abs/2104.09864): phase 1
+- [RMSNorm](https://arxiv.org/abs/1910.07467): phase 1
+- [Grouped-query attention](https://arxiv.org/abs/2305.13245): phase 1

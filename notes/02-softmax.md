@@ -47,5 +47,30 @@ next-token probabilities.
 2. `[0.5, 0.5]`
 </details>
 
+## What each step does
+
+| Step | What it does |
+|---|---|
+| Find the largest score | Picks the shift that prevents overflow |
+| Subtract it | Makes every score 0 or below; shares don't change |
+| e^ | Makes everything positive and widens the gaps |
+| Add up | Gets the total (a reduction) |
+| Divide | Turns each value into a share of 1 |
+
+## Where it's used
+- **Attention:** turns relevance scores into how much of each token to mix in
+- **Final layer:** turns a score for every token in the vocabulary into probabilities
+- **Sampling:** temperature divides the scores before softmax. Below 1 sharpens the
+  choice, above 1 flattens it
+
+**For inference speed:** it needs a max and a sum over the whole list, so it has waiting
+points. Fast attention kernels work on it in chunks.
+
+## Read next
+- [Attention Is All You Need](https://arxiv.org/abs/1706.03762): section 3.2.1, softmax in attention
+- [Accurately computing the log-sum-exp and softmax functions](https://eprints.maths.manchester.ac.uk/2765/): the overflow problem, properly
+- [Online normalizer calculation for softmax](https://arxiv.org/abs/1805.02867): max and total in one pass (short)
+- [FlashAttention](https://arxiv.org/abs/2205.14135): for phase 4; your RTX 2060 can't run version 2, but the idea still applies
+
 ## In my words
 -
