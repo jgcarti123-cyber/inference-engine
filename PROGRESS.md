@@ -1,7 +1,7 @@
 # Progress
 
 **Phase:** 0 · Foundations (week 1)
-**Next step:** lesson 2 (softmax).
+**Next step:** lesson 3 (attention by hand for 3 tokens).
 
 ## Setup
 - [x] NVIDIA driver: 620.73.04, RTX 2060 visible, 6144 MiB (2026-12-23)
@@ -15,7 +15,7 @@
 
 ## Lessons
 - [x] 1. Dot product and matrix x vector: check passes, logic by John (2026-12-23)
-- [ ] 2. Softmax
+- [x] 2. Softmax: check passes, logic by John (2026-12-23)
 - [ ] 3. Attention by hand for 3 tokens
 
 ## Decisions
