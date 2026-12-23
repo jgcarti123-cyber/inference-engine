@@ -1,7 +1,7 @@
 # Progress
 
 **Phase:** 0 · Foundations (week 1)
-**Next step:** lesson 4, matrix multiplication (all tokens at once), then the naive C++ vs NumPy timing.
+**Next step:** naive 512x512 matmul in C++ vs NumPy, timed.
 
 ## Setup
 - [x] NVIDIA driver: 620.73.04, RTX 2060 visible, 6144 MiB (2026-12-23)
@@ -17,6 +17,7 @@
 - [x] 1. Dot product and matrix x vector: check passes, logic by John (2026-12-23)
 - [x] 2. Softmax: check passes, logic by John (2026-12-23)
 - [x] 3. Attention for 3 tokens: check passes, logic by John (2026-12-24)
+- [x] 4. Matrix multiplication: check passes, logic by John (2026-12-24)
 
 ## Decisions
 - Maths starts from zero, pictures first.
