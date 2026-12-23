@@ -4,6 +4,7 @@ Short notes to reread, one file per concept. Written with Claude; the "In my wor
 
 1. [Dot product and matrix x vector](01-dot-product.md)
 2. [Softmax](02-softmax.md)
+3. [Attention](03-attention.md)
 
 ## Where these fit
 ```
