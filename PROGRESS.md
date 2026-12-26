@@ -10,7 +10,7 @@
 - [ ] SSH from the Mac
 - [x] `/data`: 1TB disk erased, ext4, label `data`, mounts at boot with `nofail`, 907GB free (2026-12-23)
 - [ ] Health checks
-- [ ] Python env (uv, PyTorch)
+- [x] Python env: `.venv`, uv, torch 2.16.0+cu132, transformers 5.27.1, fp16 matmul runs on the 2060 (2026-12-26)
 - [ ] llama.cpp baseline
 
 ## Lessons
@@ -18,6 +18,7 @@
 - [x] 2. Softmax: check passes, logic by John (2026-12-23)
 - [x] 3. Attention for 3 tokens: check passes, logic by John (2026-12-24)
 - [x] 4. Matrix multiplication: check passes, logic by John (2026-12-24)
+- [x] 5. Inside Qwen2.5-0.5B (2026-12-26): attention, heads, layers on a real sentence. By-hand attention matches the model in all 24 layers; John explained layers, heads and feed-forward back.
 
 ## Decisions
 - Maths starts from zero, pictures first.
