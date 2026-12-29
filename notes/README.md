@@ -12,6 +12,7 @@ Short notes to reread, one file per concept. Written with Claude; the "In my wor
 8. [RMSNorm](08-rmsnorm.md)
 9. [Feed-forward: one real example](09-feed-forward-real-example.md)
 10. [The whole pipeline](10-pipeline.md)
+11. [RoPE](11-rope.md)
 
 ## Where these fit
 ```
